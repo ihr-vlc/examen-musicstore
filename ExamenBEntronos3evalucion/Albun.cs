@@ -4,7 +4,7 @@ using System.Text;
 
 namespace ExamenBEntronos3evalucion
 {
-    internal class Albun
+    public class Albun
     {
         private string titulo;
         private string artista;
@@ -21,11 +21,17 @@ namespace ExamenBEntronos3evalucion
             this.disponible = disponible;
         }
 
+        public Albun()
+        {
+            
+        }
 
-        public string getTitulo() => titulo;
-        public string getArtista() => artista;
-        public int getAnyo() => anyo;
-        public bool isDisponible() => disponible;
+
+
+        public string Titulo { get; set; }
+        public string Artista { get; set; }
+        public int Anyo { get; set; }
+        public bool Disponible { get; set; }
 
 
         public override string ToString()

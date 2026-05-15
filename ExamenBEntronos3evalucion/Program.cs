@@ -16,7 +16,8 @@ foreach (Albun a in albumes)
 Console.WriteLine("ÁLBUMES DE METALLICA: ");
 foreach (Albun a in albumes)
 {
-    if (a.getArtista().Contains("Metallica"))
+    
+    if (a.Artista.Contains("Metallica"))
     {
         Console.WriteLine(a.ToString());
     }
@@ -45,3 +46,8 @@ Console.WriteLine($"nÁlbumes guardados en '{ruta}'");
 
 Console.WriteLine("albunes insertados: ");
 
+
+
+   
+
+  
