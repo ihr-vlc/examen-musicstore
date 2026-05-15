@@ -30,7 +30,7 @@ namespace ExamenBEntronos3evalucion
 
         public override string ToString()
         {
-            return $"{titulo} - {artista} ({anyo})";
+            return $"{this.titulo};{this.artista};{this.anyo}";
         }
     }
 }
