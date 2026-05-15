@@ -1,0 +1,11 @@
+a) El símbolo - aparece delante de los atributos y el + delante de los métodos. ¿Qué significa cada
+uno en términos de visibilidad?
+
+el - indica que es privado y que solo se puede acceder desde la clase y el + indica que es público y se pueden acceder desde otras clases 
+
+b) ¿Qué tipo de dato es disponible y que dos valores puede tener?
+
+es un booleano puede tener los valores true o false
+
+c) Para qué sirve el método ToString() en una clase de C#?
+para obtener una cadena de texto de un objeto 
